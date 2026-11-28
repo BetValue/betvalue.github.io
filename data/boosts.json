@@ -2,6 +2,32 @@
  {
   "book": "Unibet",
   "src": "unibet",
+  "match": 560654,
+  "home": "Arsenal",
+  "away": "Manchester City",
+  "comp": "Premier League",
+  "title": "Erling Haaland minst 2 skott på mål",
+  "odds": 2.75,
+  "was": 2.06,
+  "ends": "2026-11-29T16:30:00Z",
+  "pick": "x:sot:2:253989",
+  "p": 0.411,
+  "mp": 0.441,
+  "modelP": 0.365,
+  "legs": [
+   {
+    "label": "Erling Haaland minst 2 skott på mål",
+    "key": "x:sot:2:253989",
+    "mp": 0.441,
+    "was": 2.06,
+    "p": 0.365
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
   "match": null,
   "home": "IF Elfsborg",
   "away": "GAIS",
@@ -34,48 +60,22 @@
   "comp": "Allsvenskan",
   "title": "Paulos Abraham gör mål",
   "odds": 1.9,
-  "was": 1.61,
+  "was": 1.6,
   "ends": "2026-11-29T14:00:00Z",
   "pick": null,
-  "p": 0.565,
-  "mp": 0.565,
+  "p": 0.568,
+  "mp": 0.568,
   "modelP": null,
   "legs": [
    {
     "label": "Paulos Abraham gör mål",
     "key": null,
-    "mp": 0.565,
-    "was": 1.61,
+    "mp": 0.568,
+    "was": 1.6,
     "p": null
    }
   ],
   "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560654,
-  "home": "Arsenal",
-  "away": "Manchester City",
-  "comp": "Premier League",
-  "title": "Erling Haaland minst 2 skott på mål",
-  "odds": 2.75,
-  "was": 2.25,
-  "ends": "2026-11-29T16:30:00Z",
-  "pick": "x:sot:2:253989",
-  "p": 0.388,
-  "mp": 0.404,
-  "modelP": 0.365,
-  "legs": [
-   {
-    "label": "Erling Haaland minst 2 skott på mål",
-    "key": "x:sot:2:253989",
-    "mp": 0.404,
-    "was": 2.25,
-    "p": 0.365
-   }
-  ],
-  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
  },
  {
   "book": "Unibet",
@@ -86,18 +86,18 @@
   "comp": "Allsvenskan",
   "title": "Tobias Sana gör mål",
   "odds": 4.6,
-  "was": 4.1,
+  "was": 4.3,
   "ends": "2026-11-29T14:00:00Z",
   "pick": null,
-  "p": 0.222,
-  "mp": 0.222,
+  "p": 0.211,
+  "mp": 0.211,
   "modelP": null,
   "legs": [
    {
     "label": "Tobias Sana gör mål",
     "key": null,
-    "mp": 0.222,
-    "was": 4.1,
+    "mp": 0.211,
+    "was": 4.3,
     "p": null
    }
   ],
@@ -112,18 +112,18 @@
   "comp": "Premier League",
   "title": "Alexander Isak gör mål",
   "odds": 2.15,
-  "was": 1.89,
+  "was": 1.85,
   "ends": "2026-11-29T12:00:00Z",
   "pick": "p:6486",
-  "p": 0.418,
-  "mp": 0.481,
+  "p": 0.424,
+  "mp": 0.491,
   "modelP": 0.323,
   "legs": [
    {
     "label": "Alexander Isak gör mål",
     "key": "p:6486",
-    "mp": 0.481,
-    "was": 1.89,
+    "mp": 0.491,
+    "was": 1.85,
     "p": 0.323
    }
   ],
