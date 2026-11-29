@@ -8,18 +8,18 @@
   "comp": "Premier League",
   "title": "Erling Haaland minst 2 skott på mål",
   "odds": 2.75,
-  "was": 2.06,
+  "was": 2.05,
   "ends": "2026-11-29T16:30:00Z",
   "pick": "x:sot:2:253989",
-  "p": 0.411,
-  "mp": 0.441,
+  "p": 0.412,
+  "mp": 0.443,
   "modelP": 0.365,
   "legs": [
    {
     "label": "Erling Haaland minst 2 skott på mål",
     "key": "x:sot:2:253989",
-    "mp": 0.441,
-    "was": 2.06,
+    "mp": 0.443,
+    "was": 2.05,
     "p": 0.365
    }
   ],
@@ -60,18 +60,18 @@
   "comp": "Allsvenskan",
   "title": "Paulos Abraham gör mål",
   "odds": 1.9,
-  "was": 1.6,
+  "was": 1.63,
   "ends": "2026-11-29T14:00:00Z",
   "pick": null,
-  "p": 0.568,
-  "mp": 0.568,
+  "p": 0.558,
+  "mp": 0.558,
   "modelP": null,
   "legs": [
    {
     "label": "Paulos Abraham gör mål",
     "key": null,
-    "mp": 0.568,
-    "was": 1.6,
+    "mp": 0.558,
+    "was": 1.63,
     "p": null
    }
   ],
@@ -112,18 +112,18 @@
   "comp": "Premier League",
   "title": "Alexander Isak gör mål",
   "odds": 2.15,
-  "was": 1.85,
+  "was": 1.82,
   "ends": "2026-11-29T12:00:00Z",
   "pick": "p:6486",
-  "p": 0.424,
-  "mp": 0.491,
+  "p": 0.429,
+  "mp": 0.5,
   "modelP": 0.323,
   "legs": [
    {
     "label": "Alexander Isak gör mål",
     "key": "p:6486",
-    "mp": 0.491,
-    "was": 1.85,
+    "mp": 0.5,
+    "was": 1.82,
     "p": 0.323
    }
   ],
