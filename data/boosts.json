@@ -1,1 +1,68 @@
-[]
+[
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560663,
+  "home": "Liverpool",
+  "away": "Sunderland",
+  "comp": "Premier League",
+  "title": "Alexander Isak gör mål",
+  "odds": 2.1,
+  "was": 1.85,
+  "ends": "2026-12-02T19:30:00Z",
+  "pick": "p:6486",
+  "p": 0.455,
+  "mp": 0.491,
+  "modelP": 0.4,
+  "legs": [
+   {
+    "label": "Alexander Isak gör mål",
+    "key": "p:6486",
+    "mp": 0.491,
+    "was": 1.85,
+    "p": 0.4
+   }
+  ],
+  "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": null,
+  "home": "Skottland (d)",
+  "away": "Sverige (d)",
+  "comp": "VM-kval Damer",
+  "title": "Sverige gör minst två mål i matchen",
+  "odds": 1.8,
+  "was": null,
+  "ends": "2026-12-01T19:25:00Z",
+  "pick": null,
+  "p": null,
+  "mp": null,
+  "modelP": null,
+  "legs": [
+   {
+    "label": "Sverige gör minst två mål i matchen",
+    "key": null,
+    "mp": null,
+    "was": null,
+    "p": null
+   }
+  ],
+  "note": null
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 564857,
+  "home": "FC Barcelona",
+  "away": "Atlético Madrid",
+  "comp": "La Liga",
+  "title": "Lamine Yamal blir målskytt i matchen",
+  "odds": 2.1,
+  "ends": "2026-12-02T20:30:00Z",
+  "legs": [],
+  "p": null,
+  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
+ }
+]
