@@ -24,19 +24,5 @@
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560677,
-  "home": "Brentford",
-  "away": "Manchester City",
-  "comp": "Premier League",
-  "title": "Erling Haaland blir målskytt i matchen",
-  "odds": 1.95,
-  "ends": "2026-12-05T20:00:00Z",
-  "legs": [],
-  "p": null,
-  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
  }
 ]
