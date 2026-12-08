@@ -8,18 +8,18 @@
   "comp": "Champions League",
   "title": "Vinicius Junior gör mål eller assist",
   "odds": 2.6,
-  "was": 2.25,
+  "was": 2.3,
   "ends": "2026-12-09T20:00:00Z",
   "pick": "x:ga:1:252107",
-  "p": 0.338,
-  "mp": 0.404,
+  "p": 0.333,
+  "mp": 0.395,
   "modelP": 0.239,
   "legs": [
    {
     "label": "Vinicius Junior gör mål eller assist",
     "key": "x:ga:1:252107",
-    "mp": 0.404,
-    "was": 2.25,
+    "mp": 0.395,
+    "was": 2.3,
     "p": 0.239
    }
   ],
@@ -34,18 +34,18 @@
   "comp": "Champions League",
   "title": "Erling Haaland gör mål",
   "odds": 1.9,
-  "was": 1.73,
+  "was": 1.81,
   "ends": "2026-12-08T20:00:00Z",
   "pick": "p:38101",
-  "p": 0.461,
-  "mp": 0.525,
+  "p": 0.448,
+  "mp": 0.502,
   "modelP": 0.366,
   "legs": [
    {
     "label": "Erling Haaland gör mål",
     "key": "p:38101",
-    "mp": 0.525,
-    "was": 1.73,
+    "mp": 0.502,
+    "was": 1.81,
     "p": 0.366
    }
   ],
@@ -63,29 +63,29 @@
   "was": null,
   "ends": "2026-12-08T20:00:00Z",
   "pick": "bb:home|g:o35|x:g:1:286831",
-  "p": 0.236,
-  "mp": 0.286,
+  "p": 0.24,
+  "mp": 0.292,
   "modelP": 0.162,
   "legs": [
    {
     "label": "Bayern vinner",
     "key": "home",
-    "mp": 0.843,
-    "was": 1.16,
+    "mp": 0.833,
+    "was": 1.18,
     "p": 0.786
    },
    {
     "label": "minst 4 mål mi matchen",
     "key": "g:o35",
-    "mp": 0.609,
-    "was": 1.57,
+    "mp": 0.603,
+    "was": 1.58,
     "p": 0.468
    },
    {
     "label": "Olise gör mål",
     "key": "x:g:1:286831",
-    "mp": 0.551,
-    "was": 1.65,
+    "mp": 0.575,
+    "was": 1.58,
     "p": 0.436
    }
   ],
