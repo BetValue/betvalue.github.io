@@ -1,1 +1,94 @@
-[]
+[
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 575280,
+  "home": "Arsenal",
+  "away": "Real Madrid",
+  "comp": "Champions League",
+  "title": "Vinicius Junior gör mål eller assist",
+  "odds": 2.6,
+  "was": 2.25,
+  "ends": "2026-12-09T20:00:00Z",
+  "pick": "x:ga:1:252107",
+  "p": 0.338,
+  "mp": 0.404,
+  "modelP": 0.239,
+  "legs": [
+   {
+    "label": "Vinicius Junior gör mål eller assist",
+    "key": "x:ga:1:252107",
+    "mp": 0.404,
+    "was": 2.25,
+    "p": 0.239
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 575415,
+  "home": "FC Barcelona",
+  "away": "Manchester City",
+  "comp": "Champions League",
+  "title": "Erling Haaland gör mål",
+  "odds": 1.9,
+  "was": 1.73,
+  "ends": "2026-12-08T20:00:00Z",
+  "pick": "p:38101",
+  "p": 0.461,
+  "mp": 0.525,
+  "modelP": 0.366,
+  "legs": [
+   {
+    "label": "Erling Haaland gör mål",
+    "key": "p:38101",
+    "mp": 0.525,
+    "was": 1.73,
+    "p": 0.366
+   }
+  ],
+  "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 575417,
+  "home": "Bayern München",
+  "away": "Slavia Prag",
+  "comp": "Champions League",
+  "title": "Bayern vinner, minst 4 mål mi matchen och Olise gör mål",
+  "odds": 2.8,
+  "was": null,
+  "ends": "2026-12-08T20:00:00Z",
+  "pick": "bb:home|g:o35|x:g:1:286831",
+  "p": 0.236,
+  "mp": 0.286,
+  "modelP": 0.162,
+  "legs": [
+   {
+    "label": "Bayern vinner",
+    "key": "home",
+    "mp": 0.843,
+    "was": 1.16,
+    "p": 0.786
+   },
+   {
+    "label": "minst 4 mål mi matchen",
+    "key": "g:o35",
+    "mp": 0.609,
+    "was": 1.57,
+    "p": 0.468
+   },
+   {
+    "label": "Olise gör mål",
+    "key": "x:g:1:286831",
+    "mp": 0.551,
+    "was": 1.65,
+    "p": 0.436
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ }
+]
