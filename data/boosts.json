@@ -1,1 +1,54 @@
-[]
+[
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560685,
+  "home": "Brighton",
+  "away": "Everton",
+  "comp": "Premier League",
+  "title": "Yasin Ayari har minst ett skott på mål i matchen",
+  "odds": 2.2,
+  "was": 1.67,
+  "ends": "2026-12-13T14:00:00Z",
+  "pick": "x:sot:1:304242",
+  "p": 0.564,
+  "mp": 0.544,
+  "modelP": 0.593,
+  "legs": [
+   {
+    "label": "Yasin Ayari har minst ett skott på mål i matchen",
+    "key": "x:sot:1:304242",
+    "mp": 0.544,
+    "was": 1.67,
+    "p": 0.593
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560689,
+  "home": "Manchester City",
+  "away": "Chelsea",
+  "comp": "Premier League",
+  "title": "Erling Haaland gör mål",
+  "odds": 1.8,
+  "was": 1.58,
+  "ends": "2026-12-12T17:30:00Z",
+  "pick": "p:38101",
+  "p": 0.557,
+  "mp": 0.575,
+  "modelP": 0.531,
+  "legs": [
+   {
+    "label": "Erling Haaland gör mål",
+    "key": "p:38101",
+    "mp": 0.575,
+    "was": 1.58,
+    "p": 0.531
+   }
+  ],
+  "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
+ }
+]
