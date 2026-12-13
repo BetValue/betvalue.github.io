@@ -24,31 +24,5 @@
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560689,
-  "home": "Manchester City",
-  "away": "Chelsea",
-  "comp": "Premier League",
-  "title": "Erling Haaland gör mål",
-  "odds": 1.8,
-  "was": 1.6,
-  "ends": "2026-12-12T17:30:00Z",
-  "pick": "p:38101",
-  "p": 0.553,
-  "mp": 0.568,
-  "modelP": 0.531,
-  "legs": [
-   {
-    "label": "Erling Haaland gör mål",
-    "key": "p:38101",
-    "mp": 0.568,
-    "was": 1.6,
-    "p": 0.531
-   }
-  ],
-  "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
  }
 ]
