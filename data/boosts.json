@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560699,
+  "home": "Arsenal",
+  "away": "Manchester United",
+  "comp": "Premier League",
+  "title": "Martin Ödegaard gör mål eller assist i matchen",
+  "odds": 2.5,
+  "was": 2.02,
+  "ends": "2026-12-20T16:30:00Z",
+  "pick": null,
+  "p": 0.45,
+  "mp": 0.45,
+  "modelP": null,
+  "legs": [
+   {
+    "label": "Martin Ödegaard gör mål eller assist i matchen",
+    "key": null,
+    "mp": 0.45,
+    "was": 2.02,
+    "p": null
+   }
+  ],
+  "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
+ }
+]
