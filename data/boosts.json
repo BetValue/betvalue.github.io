@@ -8,18 +8,18 @@
   "comp": "Premier League",
   "title": "Martin Ödegaard gör mål eller assist i matchen",
   "odds": 2.5,
-  "was": 2.02,
+  "was": 2,
   "ends": "2026-12-20T16:30:00Z",
   "pick": null,
-  "p": 0.45,
-  "mp": 0.45,
+  "p": 0.455,
+  "mp": 0.455,
   "modelP": null,
   "legs": [
    {
     "label": "Martin Ödegaard gör mål eller assist i matchen",
     "key": null,
-    "mp": 0.45,
-    "was": 2.02,
+    "mp": 0.455,
+    "was": 2,
     "p": null
    }
   ],
