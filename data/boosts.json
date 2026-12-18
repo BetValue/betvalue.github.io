@@ -2,6 +2,32 @@
  {
   "book": "Unibet",
   "src": "unibet",
+  "match": 560696,
+  "home": "Manchester City",
+  "away": "Hull ",
+  "comp": "Premier League",
+  "title": "Hull gör mål i matchen",
+  "odds": 2,
+  "was": 1.7,
+  "ends": "2026-12-19T15:00:00Z",
+  "pick": "g:a-o05",
+  "p": 0.616,
+  "mp": 0.545,
+  "modelP": 0.722,
+  "legs": [
+   {
+    "label": "Hull gör mål i matchen",
+    "key": "g:a-o05",
+    "mp": 0.545,
+    "was": 1.7,
+    "p": 0.722
+   }
+  ],
+  "note": null
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
   "match": 560699,
   "home": "Arsenal",
   "away": "Manchester United",
@@ -10,16 +36,122 @@
   "odds": 2.5,
   "was": 2,
   "ends": "2026-12-20T16:30:00Z",
-  "pick": null,
-  "p": 0.455,
+  "pick": "x:ga:1:203669",
+  "p": 0.421,
   "mp": 0.455,
-  "modelP": null,
+  "modelP": 0.37,
   "legs": [
    {
     "label": "Martin Ödegaard gör mål eller assist i matchen",
-    "key": null,
+    "key": "x:ga:1:203669",
     "mp": 0.455,
     "was": 2,
+    "p": 0.37
+   }
+  ],
+  "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 558483,
+  "home": "Atalanta",
+  "away": "Napoli",
+  "comp": "Serie A",
+  "title": "Kevin De Bruyne gör mål eller assist",
+  "odds": 2.5,
+  "was": 2.2,
+  "ends": "2026-12-20T19:45:00Z",
+  "pick": null,
+  "p": 0.413,
+  "mp": 0.413,
+  "modelP": null,
+  "legs": [
+   {
+    "label": "Kevin De Bruyne gör mål eller assist",
+    "key": null,
+    "mp": 0.413,
+    "was": 2.2,
+    "p": null
+   }
+  ],
+  "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 558481,
+  "home": "Roma",
+  "away": "Juventus",
+  "comp": "Serie A",
+  "title": "Roma vinner, minst 3 mål totalt och Malen gör mål",
+  "odds": 4.4,
+  "was": null,
+  "ends": "2026-12-19T19:45:00Z",
+  "pick": "bb:home|over|p:7457",
+  "p": 0.175,
+  "mp": 0.166,
+  "modelP": 0.188,
+  "legs": [
+   {
+    "label": "Roma vinner",
+    "key": "home",
+    "mp": 0.507,
+    "was": 1.93,
+    "p": 0.551
+   },
+   {
+    "label": "minst 3 mål totalt",
+    "key": "over",
+    "mp": 0.567,
+    "was": 1.68,
+    "p": 0.593
+   },
+   {
+    "label": "Malen gör mål",
+    "key": "p:7457",
+    "mp": 0.455,
+    "was": 2,
+    "p": 0.454
+   }
+  ],
+  "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 564793,
+  "home": "FC Barcelona",
+  "away": "Real Sociedad",
+  "comp": "La Liga",
+  "title": "Barcelona vinner, minst 5 mål totalt och Raphina gör minst 2 mål",
+  "odds": 4.35,
+  "was": null,
+  "ends": "2026-12-19T20:00:00Z",
+  "pick": null,
+  "p": null,
+  "mp": null,
+  "modelP": null,
+  "legs": [
+   {
+    "label": "Barcelona vinner",
+    "key": "home",
+    "mp": 0.872,
+    "was": 1.12,
+    "p": 0.864
+   },
+   {
+    "label": "minst 5 mål totalt",
+    "key": "g:o45",
+    "mp": 0.513,
+    "was": 1.85,
+    "p": 0.66
+   },
+   {
+    "label": "Raphina gör minst 2 mål",
+    "key": null,
+    "mp": null,
+    "was": null,
     "p": null
    }
   ],
