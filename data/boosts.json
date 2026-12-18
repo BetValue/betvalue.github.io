@@ -62,17 +62,17 @@
   "odds": 2.5,
   "was": 2.2,
   "ends": "2026-12-20T19:45:00Z",
-  "pick": null,
-  "p": 0.413,
+  "pick": "x:ga:1:134947",
+  "p": 0.409,
   "mp": 0.413,
-  "modelP": null,
+  "modelP": 0.403,
   "legs": [
    {
     "label": "Kevin De Bruyne gör mål eller assist",
-    "key": null,
+    "key": "x:ga:1:134947",
     "mp": 0.413,
     "was": 2.2,
-    "p": null
+    "p": 0.403
    }
   ],
   "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
@@ -89,30 +89,30 @@
   "was": null,
   "ends": "2026-12-19T19:45:00Z",
   "pick": "bb:home|over|p:7457",
-  "p": 0.175,
-  "mp": 0.166,
-  "modelP": 0.188,
+  "p": 0.17,
+  "mp": 0.165,
+  "modelP": 0.178,
   "legs": [
    {
     "label": "Roma vinner",
     "key": "home",
     "mp": 0.507,
     "was": 1.93,
-    "p": 0.551
+    "p": 0.543
    },
    {
     "label": "minst 3 mål totalt",
     "key": "over",
     "mp": 0.567,
     "was": 1.68,
-    "p": 0.593
+    "p": 0.588
    },
    {
     "label": "Malen gör mål",
     "key": "p:7457",
     "mp": 0.455,
     "was": 2,
-    "p": 0.454
+    "p": 0.443
    }
   ],
   "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
@@ -136,8 +136,8 @@
    {
     "label": "Barcelona vinner",
     "key": "home",
-    "mp": 0.872,
-    "was": 1.12,
+    "mp": 0.87,
+    "was": 1.11,
     "p": 0.864
    },
    {
