@@ -39,14 +39,14 @@
   "pick": "x:ga:1:134947",
   "p": 0.404,
   "mp": 0.404,
-  "modelP": 0.403,
+  "modelP": 0.404,
   "legs": [
    {
     "label": "Kevin De Bruyne gör mål eller assist",
     "key": "x:ga:1:134947",
     "mp": 0.404,
     "was": 2.25,
-    "p": 0.403
+    "p": 0.404
    }
   ],
   "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
