@@ -2,32 +2,6 @@
  {
   "book": "Unibet",
   "src": "unibet",
-  "match": 560696,
-  "home": "Manchester City",
-  "away": "Hull ",
-  "comp": "Premier League",
-  "title": "Hull gör mål i matchen",
-  "odds": 2,
-  "was": 1.74,
-  "ends": "2026-12-19T15:00:00Z",
-  "pick": "g:a-o05",
-  "p": 0.608,
-  "mp": 0.532,
-  "modelP": 0.722,
-  "legs": [
-   {
-    "label": "Hull gör mål i matchen",
-    "key": "g:a-o05",
-    "mp": 0.532,
-    "was": 1.74,
-    "p": 0.722
-   }
-  ],
-  "note": null
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
   "match": 560699,
   "home": "Arsenal",
   "away": "Manchester United",
@@ -39,14 +13,14 @@
   "pick": "x:ga:1:203669",
   "p": 0.421,
   "mp": 0.455,
-  "modelP": 0.37,
+  "modelP": 0.369,
   "legs": [
    {
     "label": "Martin Ödegaard gör mål eller assist i matchen",
     "key": "x:ga:1:203669",
     "mp": 0.455,
     "was": 2,
-    "p": 0.37
+    "p": 0.369
    }
   ],
   "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
@@ -60,18 +34,18 @@
   "comp": "Serie A",
   "title": "Kevin De Bruyne gör mål eller assist",
   "odds": 2.5,
-  "was": 2.23,
+  "was": 2.25,
   "ends": "2026-12-20T19:45:00Z",
   "pick": "x:ga:1:134947",
-  "p": 0.406,
-  "mp": 0.408,
+  "p": 0.404,
+  "mp": 0.404,
   "modelP": 0.403,
   "legs": [
    {
     "label": "Kevin De Bruyne gör mål eller assist",
     "key": "x:ga:1:134947",
-    "mp": 0.408,
-    "was": 2.23,
+    "mp": 0.404,
+    "was": 2.25,
     "p": 0.403
    }
   ],
@@ -89,16 +63,16 @@
   "was": null,
   "ends": "2026-12-19T19:45:00Z",
   "pick": "bb:home|over|p:7457",
-  "p": 0.158,
-  "mp": 0.145,
-  "modelP": 0.178,
+  "p": 0.159,
+  "mp": 0.148,
+  "modelP": 0.176,
   "legs": [
    {
     "label": "Roma vinner",
     "key": "home",
     "mp": 0.471,
     "was": 2.08,
-    "p": 0.543
+    "p": 0.524
    },
    {
     "label": "minst 3 mål totalt",
@@ -110,9 +84,9 @@
    {
     "label": "Malen gör mål",
     "key": "p:7457",
-    "mp": 0.439,
-    "was": 2.07,
-    "p": 0.443
+    "mp": 0.437,
+    "was": 2.08,
+    "p": 0.444
    }
   ],
   "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
@@ -136,16 +110,16 @@
    {
     "label": "Barcelona vinner",
     "key": "home",
-    "mp": 0.849,
-    "was": 1.15,
-    "p": 0.864
+    "mp": 0.857,
+    "was": 1.14,
+    "p": 0.859
    },
    {
     "label": "minst 5 mål totalt",
     "key": "g:o45",
-    "mp": 0.475,
-    "was": 2,
-    "p": 0.66
+    "mp": 0.486,
+    "was": 1.96,
+    "p": 0.663
    },
    {
     "label": "Raphina gör minst 2 mål",
