@@ -8,18 +8,18 @@
   "comp": "Premier League",
   "title": "Hull gör mål i matchen",
   "odds": 2,
-  "was": 1.7,
+  "was": 1.74,
   "ends": "2026-12-19T15:00:00Z",
   "pick": "g:a-o05",
-  "p": 0.616,
-  "mp": 0.545,
+  "p": 0.608,
+  "mp": 0.532,
   "modelP": 0.722,
   "legs": [
    {
     "label": "Hull gör mål i matchen",
     "key": "g:a-o05",
-    "mp": 0.545,
-    "was": 1.7,
+    "mp": 0.532,
+    "was": 1.74,
     "p": 0.722
    }
   ],
@@ -60,18 +60,18 @@
   "comp": "Serie A",
   "title": "Kevin De Bruyne gör mål eller assist",
   "odds": 2.5,
-  "was": 2.2,
+  "was": 2.23,
   "ends": "2026-12-20T19:45:00Z",
   "pick": "x:ga:1:134947",
-  "p": 0.409,
-  "mp": 0.413,
+  "p": 0.406,
+  "mp": 0.408,
   "modelP": 0.403,
   "legs": [
    {
     "label": "Kevin De Bruyne gör mål eller assist",
     "key": "x:ga:1:134947",
-    "mp": 0.413,
-    "was": 2.2,
+    "mp": 0.408,
+    "was": 2.23,
     "p": 0.403
    }
   ],
@@ -89,29 +89,29 @@
   "was": null,
   "ends": "2026-12-19T19:45:00Z",
   "pick": "bb:home|over|p:7457",
-  "p": 0.17,
-  "mp": 0.165,
+  "p": 0.158,
+  "mp": 0.145,
   "modelP": 0.178,
   "legs": [
    {
     "label": "Roma vinner",
     "key": "home",
-    "mp": 0.507,
-    "was": 1.93,
+    "mp": 0.471,
+    "was": 2.08,
     "p": 0.543
    },
    {
     "label": "minst 3 mål totalt",
     "key": "over",
-    "mp": 0.567,
-    "was": 1.68,
-    "p": 0.588
+    "mp": 0.558,
+    "was": 1.7,
+    "p": 0.589
    },
    {
     "label": "Malen gör mål",
     "key": "p:7457",
-    "mp": 0.455,
-    "was": 2,
+    "mp": 0.439,
+    "was": 2.07,
     "p": 0.443
    }
   ],
@@ -136,15 +136,15 @@
    {
     "label": "Barcelona vinner",
     "key": "home",
-    "mp": 0.83,
-    "was": 1.18,
+    "mp": 0.849,
+    "was": 1.15,
     "p": 0.864
    },
    {
     "label": "minst 5 mål totalt",
     "key": "g:o45",
-    "mp": 0.46,
-    "was": 2.07,
+    "mp": 0.475,
+    "was": 2,
     "p": 0.66
    },
    {
