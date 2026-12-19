@@ -136,15 +136,15 @@
    {
     "label": "Barcelona vinner",
     "key": "home",
-    "mp": 0.87,
-    "was": 1.11,
+    "mp": 0.83,
+    "was": 1.18,
     "p": 0.864
    },
    {
     "label": "minst 5 mål totalt",
     "key": "g:o45",
-    "mp": 0.513,
-    "was": 1.85,
+    "mp": 0.46,
+    "was": 2.07,
     "p": 0.66
    },
    {
