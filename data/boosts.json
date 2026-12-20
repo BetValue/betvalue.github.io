@@ -2,51 +2,25 @@
  {
   "book": "Unibet",
   "src": "unibet",
-  "match": 560699,
-  "home": "Arsenal",
-  "away": "Manchester United",
-  "comp": "Premier League",
-  "title": "Martin Ödegaard gör mål eller assist i matchen",
-  "odds": 2.5,
-  "was": 1.98,
-  "ends": "2026-12-20T16:30:00Z",
-  "pick": "x:ga:1:203669",
-  "p": 0.423,
-  "mp": 0.459,
-  "modelP": 0.369,
-  "legs": [
-   {
-    "label": "Martin Ödegaard gör mål eller assist i matchen",
-    "key": "x:ga:1:203669",
-    "mp": 0.459,
-    "was": 1.98,
-    "p": 0.369
-   }
-  ],
-  "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
   "match": 558483,
   "home": "Atalanta",
   "away": "Napoli",
   "comp": "Serie A",
   "title": "Kevin De Bruyne gör mål eller assist",
   "odds": 2.5,
-  "was": 2.2,
+  "was": 2.15,
   "ends": "2026-12-20T19:45:00Z",
   "pick": "x:ga:1:134947",
-  "p": 0.409,
-  "mp": 0.413,
-  "modelP": 0.404,
+  "p": 0.416,
+  "mp": 0.423,
+  "modelP": 0.405,
   "legs": [
    {
     "label": "Kevin De Bruyne gör mål eller assist",
     "key": "x:ga:1:134947",
-    "mp": 0.413,
-    "was": 2.2,
-    "p": 0.404
+    "mp": 0.423,
+    "was": 2.15,
+    "p": 0.405
    }
   ],
   "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
