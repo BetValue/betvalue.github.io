@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560701,
+  "home": "Chelsea",
+  "away": "Aston Villa",
+  "comp": "Premier League",
+  "title": "Morgan Rogers gör mål eller assist i matchen",
+  "odds": 2.2,
+  "was": 1.83,
+  "ends": "2026-12-21T20:00:00Z",
+  "pick": "x:ga:1:265653",
+  "p": 0.437,
+  "mp": 0.497,
+  "modelP": 0.348,
+  "legs": [
+   {
+    "label": "Morgan Rogers gör mål eller assist i matchen",
+    "key": "x:ga:1:265653",
+    "mp": 0.497,
+    "was": 1.83,
+    "p": 0.348
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ }
+]
