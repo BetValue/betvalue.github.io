@@ -2,27 +2,41 @@
  {
   "book": "Unibet",
   "src": "unibet",
-  "match": 560701,
-  "home": "Chelsea",
-  "away": "Aston Villa",
+  "match": 560704,
+  "home": "Crystal Palace",
+  "away": "Arsenal",
   "comp": "Premier League",
-  "title": "Morgan Rogers gör mål eller assist i matchen",
-  "odds": 2.2,
-  "was": 1.83,
-  "ends": "2026-12-21T20:00:00Z",
-  "pick": "x:ga:1:265653",
-  "p": 0.437,
-  "mp": 0.497,
-  "modelP": 0.348,
+  "title": "Ben White gör mål eller assist i matchen",
+  "odds": 5.5,
+  "was": 4.7,
+  "ends": "2026-12-27T19:00:00Z",
+  "pick": null,
+  "p": 0.193,
+  "mp": 0.193,
+  "modelP": null,
   "legs": [
    {
-    "label": "Morgan Rogers gör mål eller assist i matchen",
-    "key": "x:ga:1:265653",
-    "mp": 0.497,
-    "was": 1.83,
-    "p": 0.348
+    "label": "Ben White gör mål eller assist i matchen",
+    "key": null,
+    "mp": 0.193,
+    "was": 4.7,
+    "p": null
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560710,
+  "home": "Hull ",
+  "away": "Liverpool",
+  "comp": "Premier League",
+  "title": "Cody Gakpo to score",
+  "odds": 3.4,
+  "ends": "2026-12-26T17:30:00Z",
+  "legs": [],
+  "p": null,
+  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
  }
 ]
