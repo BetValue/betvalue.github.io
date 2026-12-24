@@ -8,18 +8,18 @@
   "comp": "Premier League",
   "title": "Ben White gör mål eller assist i matchen",
   "odds": 5.5,
-  "was": 4.5,
+  "was": 4.4,
   "ends": "2026-12-27T19:00:00Z",
   "pick": null,
-  "p": 0.202,
-  "mp": 0.202,
+  "p": 0.207,
+  "mp": 0.207,
   "modelP": null,
   "legs": [
    {
     "label": "Ben White gör mål eller assist i matchen",
     "key": null,
-    "mp": 0.202,
-    "was": 4.5,
+    "mp": 0.207,
+    "was": 4.4,
     "p": null
    }
   ],
@@ -34,44 +34,18 @@
   "comp": "Premier League",
   "title": "Yasin Ayari har minst ett skott på mål",
   "odds": 2,
-  "was": 1.67,
+  "was": 1.66,
   "ends": "2026-12-26T15:00:00Z",
   "pick": null,
-  "p": 0.544,
-  "mp": 0.544,
+  "p": 0.548,
+  "mp": 0.548,
   "modelP": null,
   "legs": [
    {
     "label": "Yasin Ayari har minst ett skott på mål",
     "key": null,
-    "mp": 0.544,
-    "was": 1.67,
-    "p": null
-   }
-  ],
-  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560703,
-  "home": "Manchester United",
-  "away": "Nottingham",
-  "comp": "Premier League",
-  "title": "Bruno Fernandes gör mål i matchen",
-  "odds": 3.4,
-  "was": 2.85,
-  "ends": "2026-12-27T16:30:00Z",
-  "pick": null,
-  "p": 0.319,
-  "mp": 0.319,
-  "modelP": null,
-  "legs": [
-   {
-    "label": "Bruno Fernandes gör mål i matchen",
-    "key": null,
-    "mp": 0.319,
-    "was": 2.85,
+    "mp": 0.548,
+    "was": 1.66,
     "p": null
    }
   ],
@@ -86,18 +60,44 @@
   "comp": "Premier League",
   "title": "Rayan Cherki gör en assist i matchen",
   "odds": 3.7,
-  "was": 3.2,
+  "was": 3.1,
   "ends": "2026-12-26T20:00:00Z",
   "pick": null,
-  "p": 0.284,
-  "mp": 0.284,
+  "p": 0.293,
+  "mp": 0.293,
   "modelP": null,
   "legs": [
    {
     "label": "Rayan Cherki gör en assist i matchen",
     "key": null,
-    "mp": 0.284,
-    "was": 3.2,
+    "mp": 0.293,
+    "was": 3.1,
+    "p": null
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560703,
+  "home": "Manchester United",
+  "away": "Nottingham",
+  "comp": "Premier League",
+  "title": "Bruno Fernandes gör mål i matchen",
+  "odds": 3.4,
+  "was": 2.9,
+  "ends": "2026-12-27T16:30:00Z",
+  "pick": null,
+  "p": 0.313,
+  "mp": 0.313,
+  "modelP": null,
+  "legs": [
+   {
+    "label": "Bruno Fernandes gör mål i matchen",
+    "key": null,
+    "mp": 0.313,
+    "was": 2.9,
     "p": null
    }
   ],
@@ -120,42 +120,28 @@
  {
   "book": "Unibet",
   "src": "unibet",
-  "match": 560702,
-  "home": "Aston Villa",
-  "away": "Leeds",
+  "match": 560708,
+  "home": "Fulham",
+  "away": "Brighton",
   "comp": "Premier League",
-  "title": "Aston Villa, Brighton och Tottenham allt att vinna",
-  "odds": 10.5,
-  "ends": "2026-12-26T12:30:00Z",
-  "legs": [],
-  "p": null,
-  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560710,
-  "home": "Hull ",
-  "away": "Liverpool",
-  "comp": "Premier League",
-  "title": "Aleksander Isak gör mål och minst 2 skott på mål",
-  "odds": 3.5,
+  "title": "Yasin Ayari gör mål och har minst 2 skott på mål",
+  "odds": 12.5,
   "was": null,
-  "ends": "2026-12-26T17:30:00Z",
+  "ends": "2026-12-26T15:00:00Z",
   "pick": null,
   "p": null,
   "mp": null,
   "modelP": null,
   "legs": [
    {
-    "label": "Aleksander Isak gör mål",
+    "label": "Yasin Ayari gör mål",
     "key": null,
-    "mp": 0.446,
-    "was": 2.04,
+    "mp": 0.182,
+    "was": 5,
     "p": null
    },
    {
-    "label": "minst 2 skott på mål",
+    "label": "har minst 2 skott på mål",
     "key": null,
     "mp": null,
     "was": null,
@@ -196,10 +182,10 @@
   "legs": [
    {
     "label": "Aleksander Isak gör mål",
-    "key": null,
+    "key": "p:6486",
     "mp": 0.446,
     "was": 2.04,
-    "p": null
+    "p": 0.207
    },
    {
     "label": "minst 2 skott på mål",
@@ -210,20 +196,6 @@
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560707,
-  "home": "Newcastle United",
-  "away": "Manchester City",
-  "comp": "Premier League",
-  "title": "Manchester City att vinna och Erling Haaland första målgörare",
-  "odds": 6,
-  "ends": "2026-12-26T20:00:00Z",
-  "legs": [],
-  "p": null,
-  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
  },
  {
   "book": "Unibet",
