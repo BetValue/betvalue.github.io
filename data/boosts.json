@@ -34,18 +34,18 @@
   "comp": "Premier League",
   "title": "Yasin Ayari har minst ett skott på mål",
   "odds": 2,
-  "was": 1.65,
+  "was": 1.67,
   "ends": "2026-12-26T15:00:00Z",
   "pick": null,
-  "p": 0.551,
-  "mp": 0.551,
+  "p": 0.544,
+  "mp": 0.544,
   "modelP": null,
   "legs": [
    {
     "label": "Yasin Ayari har minst ett skott på mål",
     "key": null,
-    "mp": 0.551,
-    "was": 1.65,
+    "mp": 0.544,
+    "was": 1.67,
     "p": null
    }
   ],
@@ -150,8 +150,8 @@
    {
     "label": "Aleksander Isak gör mål",
     "key": null,
-    "mp": 0.45,
-    "was": 2.02,
+    "mp": 0.446,
+    "was": 2.04,
     "p": null
    },
    {
@@ -197,8 +197,8 @@
    {
     "label": "Aleksander Isak gör mål",
     "key": null,
-    "mp": 0.45,
-    "was": 2.02,
+    "mp": 0.446,
+    "was": 2.04,
     "p": null
    },
    {
