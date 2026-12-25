@@ -54,6 +54,32 @@
  {
   "book": "Unibet",
   "src": "unibet",
+  "match": 560703,
+  "home": "Manchester United",
+  "away": "Nottingham",
+  "comp": "Premier League",
+  "title": "Bruno Fernandes gör mål i matchen",
+  "odds": 3.4,
+  "was": 2.85,
+  "ends": "2026-12-27T16:30:00Z",
+  "pick": null,
+  "p": 0.319,
+  "mp": 0.319,
+  "modelP": null,
+  "legs": [
+   {
+    "label": "Bruno Fernandes gör mål i matchen",
+    "key": null,
+    "mp": 0.319,
+    "was": 2.85,
+    "p": null
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
   "match": 560707,
   "home": "Newcastle United",
   "away": "Manchester City",
@@ -72,32 +98,6 @@
     "key": null,
     "mp": 0.293,
     "was": 3.1,
-    "p": null
-   }
-  ],
-  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560703,
-  "home": "Manchester United",
-  "away": "Nottingham",
-  "comp": "Premier League",
-  "title": "Bruno Fernandes gör mål i matchen",
-  "odds": 3.4,
-  "was": 2.9,
-  "ends": "2026-12-27T16:30:00Z",
-  "pick": null,
-  "p": 0.313,
-  "mp": 0.313,
-  "modelP": null,
-  "legs": [
-   {
-    "label": "Bruno Fernandes gör mål i matchen",
-    "key": null,
-    "mp": 0.313,
-    "was": 2.9,
     "p": null
    }
   ],
