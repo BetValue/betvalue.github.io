@@ -11,16 +11,16 @@
   "was": 4.4,
   "ends": "2026-12-27T19:00:00Z",
   "pick": "x:ga:1:241077",
-  "p": 0.277,
+  "p": 0.278,
   "mp": 0.207,
-  "modelP": 0.383,
+  "modelP": 0.385,
   "legs": [
    {
     "label": "Ben White gör mål eller assist i matchen",
     "key": "x:ga:1:241077",
     "mp": 0.207,
     "was": 4.4,
-    "p": 0.383
+    "p": 0.385
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
@@ -28,24 +28,24 @@
  {
   "book": "Unibet",
   "src": "unibet",
-  "match": 560708,
-  "home": "Fulham",
-  "away": "Brighton",
+  "match": 560707,
+  "home": "Newcastle United",
+  "away": "Manchester City",
   "comp": "Premier League",
-  "title": "Yasin Ayari har minst ett skott på mål",
-  "odds": 2,
-  "was": 1.64,
-  "ends": "2026-12-26T15:00:00Z",
+  "title": "Rayan Cherki gör en assist i matchen",
+  "odds": 3.7,
+  "was": 3.1,
+  "ends": "2026-12-26T20:00:00Z",
   "pick": null,
-  "p": 0.554,
-  "mp": 0.554,
+  "p": 0.293,
+  "mp": 0.293,
   "modelP": null,
   "legs": [
    {
-    "label": "Yasin Ayari har minst ett skott på mål",
+    "label": "Rayan Cherki gör en assist i matchen",
     "key": null,
-    "mp": 0.554,
-    "was": 1.64,
+    "mp": 0.293,
+    "was": 3.1,
     "p": null
    }
   ],
@@ -65,134 +65,14 @@
   "pick": "p:3257",
   "p": 0.311,
   "mp": 0.319,
-  "modelP": 0.299,
+  "modelP": 0.298,
   "legs": [
    {
     "label": "Bruno Fernandes gör mål i matchen",
     "key": "p:3257",
     "mp": 0.319,
     "was": 2.85,
-    "p": 0.299
-   }
-  ],
-  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560707,
-  "home": "Newcastle United",
-  "away": "Manchester City",
-  "comp": "Premier League",
-  "title": "Rayan Cherki gör en assist i matchen",
-  "odds": 3.7,
-  "was": 3.2,
-  "ends": "2026-12-26T20:00:00Z",
-  "pick": null,
-  "p": 0.284,
-  "mp": 0.284,
-  "modelP": null,
-  "legs": [
-   {
-    "label": "Rayan Cherki gör en assist i matchen",
-    "key": null,
-    "mp": 0.284,
-    "was": 3.2,
-    "p": null
-   }
-  ],
-  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560702,
-  "home": "Aston Villa",
-  "away": "Leeds",
-  "comp": "Premier League",
-  "title": "Aston Villa, Brighton och Tottenham allt att vinna",
-  "odds": 10,
-  "ends": "2026-12-26T12:30:00Z",
-  "legs": [],
-  "p": null,
-  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560708,
-  "home": "Fulham",
-  "away": "Brighton",
-  "comp": "Premier League",
-  "title": "Yasin Ayari gör mål och har minst 2 skott på mål",
-  "odds": 12.5,
-  "was": null,
-  "ends": "2026-12-26T15:00:00Z",
-  "pick": null,
-  "p": null,
-  "mp": null,
-  "modelP": null,
-  "legs": [
-   {
-    "label": "Yasin Ayari gör mål",
-    "key": null,
-    "mp": 0.182,
-    "was": 5,
-    "p": null
-   },
-   {
-    "label": "har minst 2 skott på mål",
-    "key": null,
-    "mp": null,
-    "was": null,
-    "p": null
-   }
-  ],
-  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560710,
-  "home": "Hull ",
-  "away": "Liverpool",
-  "comp": "Premier League",
-  "title": "Cody Gakpo to score",
-  "odds": 3.4,
-  "ends": "2026-12-26T17:30:00Z",
-  "legs": [],
-  "p": null,
-  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560710,
-  "home": "Hull ",
-  "away": "Liverpool",
-  "comp": "Premier League",
-  "title": "Aleksander Isak gör mål och minst 2 skott på mål",
-  "odds": 3,
-  "was": null,
-  "ends": "2026-12-26T17:30:00Z",
-  "pick": null,
-  "p": null,
-  "mp": null,
-  "modelP": null,
-  "legs": [
-   {
-    "label": "Aleksander Isak gör mål",
-    "key": "p:6486",
-    "mp": 0.532,
-    "was": 1.71,
-    "p": 0.207
-   },
-   {
-    "label": "minst 2 skott på mål",
-    "key": null,
-    "mp": null,
-    "was": null,
-    "p": null
+    "p": 0.298
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
