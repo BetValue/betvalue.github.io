@@ -10,17 +10,17 @@
   "odds": 5.5,
   "was": 4.4,
   "ends": "2026-12-27T19:00:00Z",
-  "pick": null,
-  "p": 0.207,
+  "pick": "x:ga:1:241077",
+  "p": 0.277,
   "mp": 0.207,
-  "modelP": null,
+  "modelP": 0.383,
   "legs": [
    {
     "label": "Ben White gör mål eller assist i matchen",
-    "key": null,
+    "key": "x:ga:1:241077",
     "mp": 0.207,
     "was": 4.4,
-    "p": null
+    "p": 0.383
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
@@ -86,18 +86,18 @@
   "comp": "Premier League",
   "title": "Bruno Fernandes gör mål i matchen",
   "odds": 3.4,
-  "was": 2.9,
+  "was": 2.85,
   "ends": "2026-12-27T16:30:00Z",
   "pick": "p:3257",
-  "p": 0.307,
-  "mp": 0.313,
+  "p": 0.311,
+  "mp": 0.319,
   "modelP": 0.299,
   "legs": [
    {
     "label": "Bruno Fernandes gör mål i matchen",
     "key": "p:3257",
-    "mp": 0.313,
-    "was": 2.9,
+    "mp": 0.319,
+    "was": 2.85,
     "p": 0.299
    }
   ],
@@ -183,8 +183,8 @@
    {
     "label": "Aleksander Isak gör mål",
     "key": "p:6486",
-    "mp": 0.5,
-    "was": 1.82,
+    "mp": 0.514,
+    "was": 1.77,
     "p": 0.207
    },
    {
