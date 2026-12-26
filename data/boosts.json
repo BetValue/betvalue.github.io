@@ -34,44 +34,18 @@
   "comp": "Premier League",
   "title": "Yasin Ayari har minst ett skott på mål",
   "odds": 2,
-  "was": 1.65,
+  "was": 1.64,
   "ends": "2026-12-26T15:00:00Z",
   "pick": null,
-  "p": 0.551,
-  "mp": 0.551,
+  "p": 0.554,
+  "mp": 0.554,
   "modelP": null,
   "legs": [
    {
     "label": "Yasin Ayari har minst ett skott på mål",
     "key": null,
-    "mp": 0.551,
-    "was": 1.65,
-    "p": null
-   }
-  ],
-  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560707,
-  "home": "Newcastle United",
-  "away": "Manchester City",
-  "comp": "Premier League",
-  "title": "Rayan Cherki gör en assist i matchen",
-  "odds": 3.7,
-  "was": 3.1,
-  "ends": "2026-12-26T20:00:00Z",
-  "pick": null,
-  "p": 0.293,
-  "mp": 0.293,
-  "modelP": null,
-  "legs": [
-   {
-    "label": "Rayan Cherki gör en assist i matchen",
-    "key": null,
-    "mp": 0.293,
-    "was": 3.1,
+    "mp": 0.554,
+    "was": 1.64,
     "p": null
    }
   ],
@@ -106,12 +80,38 @@
  {
   "book": "Unibet",
   "src": "unibet",
+  "match": 560707,
+  "home": "Newcastle United",
+  "away": "Manchester City",
+  "comp": "Premier League",
+  "title": "Rayan Cherki gör en assist i matchen",
+  "odds": 3.7,
+  "was": 3.2,
+  "ends": "2026-12-26T20:00:00Z",
+  "pick": null,
+  "p": 0.284,
+  "mp": 0.284,
+  "modelP": null,
+  "legs": [
+   {
+    "label": "Rayan Cherki gör en assist i matchen",
+    "key": null,
+    "mp": 0.284,
+    "was": 3.2,
+    "p": null
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
   "match": 560702,
   "home": "Aston Villa",
   "away": "Leeds",
   "comp": "Premier League",
   "title": "Aston Villa, Brighton och Tottenham allt att vinna",
-  "odds": 10.5,
+  "odds": 10,
   "ends": "2026-12-26T12:30:00Z",
   "legs": [],
   "p": null,
@@ -172,7 +172,7 @@
   "away": "Liverpool",
   "comp": "Premier League",
   "title": "Aleksander Isak gör mål och minst 2 skott på mål",
-  "odds": 3.4,
+  "odds": 3,
   "was": null,
   "ends": "2026-12-26T17:30:00Z",
   "pick": null,
@@ -183,8 +183,8 @@
    {
     "label": "Aleksander Isak gör mål",
     "key": "p:6486",
-    "mp": 0.514,
-    "was": 1.77,
+    "mp": 0.532,
+    "was": 1.71,
     "p": 0.207
    },
    {
