@@ -8,18 +8,18 @@
   "comp": "Premier League",
   "title": "Ben White gör mål eller assist i matchen",
   "odds": 5.5,
-  "was": 4.4,
+  "was": 4.5,
   "ends": "2026-12-27T19:00:00Z",
   "pick": "x:ga:1:241077",
-  "p": 0.279,
-  "mp": 0.207,
+  "p": 0.276,
+  "mp": 0.202,
   "modelP": 0.386,
   "legs": [
    {
     "label": "Ben White gör mål eller assist i matchen",
     "key": "x:ga:1:241077",
-    "mp": 0.207,
-    "was": 4.4,
+    "mp": 0.202,
+    "was": 4.5,
     "p": 0.386
    }
   ],
