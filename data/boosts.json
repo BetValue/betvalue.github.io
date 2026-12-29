@@ -2,32 +2,6 @@
  {
   "book": "Unibet",
   "src": "unibet",
-  "match": 560720,
-  "home": "Everton",
-  "away": "Manchester City",
-  "comp": "Premier League",
-  "title": "Erling Haaland gör minst 2 mål",
-  "odds": 5,
-  "was": 4.1,
-  "ends": "2026-12-29T20:15:00Z",
-  "pick": null,
-  "p": 0.222,
-  "mp": 0.222,
-  "modelP": null,
-  "legs": [
-   {
-    "label": "Erling Haaland gör minst 2 mål",
-    "key": null,
-    "mp": 0.222,
-    "was": 4.1,
-    "p": null
-   }
-  ],
-  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
   "match": 560712,
   "home": "Fulham",
   "away": "Arsenal",
@@ -37,73 +11,26 @@
   "was": null,
   "ends": "2026-12-30T19:30:00Z",
   "pick": "bb:p:171|x:a:1:203669",
-  "p": 0.075,
-  "mp": 0.086,
-  "modelP": 0.059,
+  "p": 0.079,
+  "mp": 0.091,
+  "modelP": 0.061,
   "legs": [
    {
     "label": "Kai Havertz gör mål",
     "key": "p:171",
-    "mp": 0.371,
-    "was": 2.45,
-    "p": 0.278
+    "mp": 0.379,
+    "was": 2.4,
+    "p": 0.283
    },
    {
     "label": "Martin Ødegaard står för minst en assist",
     "key": "x:a:1:203669",
-    "mp": 0.233,
-    "was": 3.9,
-    "p": 0.214
+    "mp": 0.239,
+    "was": 3.8,
+    "p": 0.215
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560719,
-  "home": "Tottenham",
-  "away": "Brighton",
-  "comp": "Premier League",
-  "title": "James Maddison gör mål och har över 1,5 skott på mål",
-  "odds": 9,
-  "was": null,
-  "ends": "2026-12-29T19:30:00Z",
-  "pick": null,
-  "p": null,
-  "mp": null,
-  "modelP": null,
-  "legs": [
-   {
-    "label": "James Maddison gör mål",
-    "key": "p:3992",
-    "mp": 0.216,
-    "was": 4.2,
-    "p": 0.141
-   },
-   {
-    "label": "har över 1,5 skott på mål",
-    "key": null,
-    "mp": null,
-    "was": null,
-    "p": null
-   }
-  ],
-  "note": "Spelaren måste starta matchen för att spel ska vara giltiga"
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560716,
-  "home": "Hull ",
-  "away": "Leeds",
-  "comp": "Premier League",
-  "title": "Leeds, Brighton och Man City vinner alla sina matcher",
-  "odds": 7,
-  "ends": "2026-12-29T19:30:00Z",
-  "legs": [],
-  "p": null,
-  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
  },
  {
   "book": "Unibet",
@@ -126,7 +53,7 @@
     "key": "x:g:1:230945",
     "mp": 0.331,
     "was": 2.75,
-    "p": 0.357
+    "p": 0.356
    },
    {
     "label": "har över 1,5 skott på mål",
