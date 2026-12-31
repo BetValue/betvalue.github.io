@@ -1,1 +1,178 @@
-[]
+[
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560722,
+  "home": "Bournemouth",
+  "away": "Aston Villa",
+  "comp": "Premier League",
+  "title": "Nicolas Jackson gör matchens första mål",
+  "odds": 5.8,
+  "was": 2.5,
+  "ends": "2027-01-02T17:30:00Z",
+  "pick": "p:152515",
+  "p": 0.344,
+  "mp": 0.364,
+  "modelP": 0.315,
+  "legs": [
+   {
+    "label": "Nicolas Jackson gör matchens första mål",
+    "key": "p:152515",
+    "mp": 0.364,
+    "was": 2.5,
+    "p": 0.315
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560731,
+  "home": "Manchester City",
+  "away": "Tottenham",
+  "comp": "Premier League",
+  "title": "Erling Haaland gör mål och Manchester City vinner",
+  "odds": 2.4,
+  "was": null,
+  "ends": "2027-01-03T16:30:00Z",
+  "pick": null,
+  "p": 0.313,
+  "mp": 0.313,
+  "modelP": null,
+  "legs": [
+   {
+    "label": "Erling Haaland gör mål",
+    "key": null,
+    "mp": 0.544,
+    "was": 1.67,
+    "p": null
+   },
+   {
+    "label": "Manchester City vinner",
+    "key": "home",
+    "mp": 0.575,
+    "was": 1.7,
+    "p": 0.52
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560724,
+  "home": "Leeds",
+  "away": "Everton",
+  "comp": "Premier League",
+  "title": "Leeds vinner och Dominic Calvert-Lewin gör mål",
+  "odds": 3,
+  "was": null,
+  "ends": "2027-01-01T20:00:00Z",
+  "pick": "bb:home|p:7839",
+  "p": 0.234,
+  "mp": 0.246,
+  "modelP": 0.216,
+  "legs": [
+   {
+    "label": "Leeds vinner",
+    "key": "home",
+    "mp": 0.545,
+    "was": 1.79,
+    "p": 0.566
+   },
+   {
+    "label": "Dominic Calvert-Lewin gör mål",
+    "key": "p:7839",
+    "mp": 0.45,
+    "was": 2.02,
+    "p": 0.381
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560724,
+  "home": "Leeds",
+  "away": "Everton",
+  "comp": "Premier League",
+  "title": "Leeds vinner och håller nollan",
+  "odds": 3,
+  "ends": "2027-01-01T20:00:00Z",
+  "legs": [],
+  "p": null,
+  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560730,
+  "home": "Brighton",
+  "away": "Manchester United",
+  "comp": "Premier League",
+  "title": "Marcus Rashford, Bruno Fernandes och Charalampos Kostoulas – minst 1 skott på mål vardera",
+  "odds": 4,
+  "ends": "2027-01-02T12:30:00Z",
+  "legs": [],
+  "p": null,
+  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560725,
+  "home": "Arsenal",
+  "away": "Ipswich Town",
+  "comp": "Premier League",
+  "title": "Arsenal och Liverpool vinner sina matcher och samtliga fyra lag gör mål",
+  "odds": 5.5,
+  "ends": "2027-01-02T15:00:00Z",
+  "legs": [],
+  "p": null,
+  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 564805,
+  "home": "Espanyol ",
+  "away": "FC Barcelona",
+  "comp": "La Liga",
+  "title": "Raphinha och Lamine Yamal gör båda mål",
+  "odds": 3.6,
+  "ends": "2027-01-02T20:00:00Z",
+  "legs": [],
+  "p": null,
+  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560728,
+  "home": "Chelsea",
+  "away": "Newcastle United",
+  "comp": "Premier League",
+  "title": "Morgan Rogers och Cole Palmer gör mål eller assist, båda spelarna",
+  "odds": 3.6,
+  "ends": "2027-01-03T14:00:00Z",
+  "legs": [],
+  "p": null,
+  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 564798,
+  "home": "Real Madrid",
+  "away": "Getafe",
+  "comp": "La Liga",
+  "title": "Arda Güler och Jude Bellingham – minst 2 skott på mål vardera",
+  "odds": 8,
+  "ends": "2027-01-03T15:15:00Z",
+  "legs": [],
+  "p": null,
+  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
+ }
+]
