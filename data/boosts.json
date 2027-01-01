@@ -28,39 +28,6 @@
  {
   "book": "Unibet",
   "src": "unibet",
-  "match": 560724,
-  "home": "Leeds",
-  "away": "Everton",
-  "comp": "Premier League",
-  "title": "Leeds vinner och Dominic Calvert-Lewin gör mål",
-  "odds": 3,
-  "was": null,
-  "ends": "2027-01-01T20:00:00Z",
-  "pick": "bb:home|p:7839",
-  "p": 0.227,
-  "mp": 0.236,
-  "modelP": 0.213,
-  "legs": [
-   {
-    "label": "Leeds vinner",
-    "key": "home",
-    "mp": 0.529,
-    "was": 1.85,
-    "p": 0.56
-   },
-   {
-    "label": "Dominic Calvert-Lewin gör mål",
-    "key": "p:7839",
-    "mp": 0.446,
-    "was": 2.04,
-    "p": 0.381
-   }
-  ],
-  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
   "match": 560731,
   "home": "Manchester City",
   "away": "Tottenham",
@@ -90,20 +57,6 @@
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560724,
-  "home": "Leeds",
-  "away": "Everton",
-  "comp": "Premier League",
-  "title": "Leeds vinner och håller nollan",
-  "odds": 3,
-  "ends": "2027-01-01T20:00:00Z",
-  "legs": [],
-  "p": null,
-  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
  },
  {
   "book": "Unibet",
