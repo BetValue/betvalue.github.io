@@ -8,52 +8,19 @@
   "comp": "Premier League",
   "title": "Nicolas Jackson gör matchens första mål",
   "odds": 5.8,
-  "was": 2.5,
+  "was": 2.55,
   "ends": "2027-01-02T17:30:00Z",
   "pick": "p:152515",
-  "p": 0.344,
-  "mp": 0.364,
+  "p": 0.34,
+  "mp": 0.357,
   "modelP": 0.315,
   "legs": [
    {
     "label": "Nicolas Jackson gör matchens första mål",
     "key": "p:152515",
-    "mp": 0.364,
-    "was": 2.5,
+    "mp": 0.357,
+    "was": 2.55,
     "p": 0.315
-   }
-  ],
-  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560731,
-  "home": "Manchester City",
-  "away": "Tottenham",
-  "comp": "Premier League",
-  "title": "Erling Haaland gör mål och Manchester City vinner",
-  "odds": 2.4,
-  "was": null,
-  "ends": "2027-01-03T16:30:00Z",
-  "pick": null,
-  "p": 0.313,
-  "mp": 0.313,
-  "modelP": null,
-  "legs": [
-   {
-    "label": "Erling Haaland gör mål",
-    "key": null,
-    "mp": 0.544,
-    "was": 1.67,
-    "p": null
-   },
-   {
-    "label": "Manchester City vinner",
-    "key": "home",
-    "mp": 0.575,
-    "was": 1.7,
-    "p": 0.52
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
@@ -70,23 +37,56 @@
   "was": null,
   "ends": "2027-01-01T20:00:00Z",
   "pick": "bb:home|p:7839",
-  "p": 0.232,
-  "mp": 0.243,
-  "modelP": 0.216,
+  "p": 0.227,
+  "mp": 0.236,
+  "modelP": 0.213,
   "legs": [
    {
     "label": "Leeds vinner",
     "key": "home",
-    "mp": 0.54,
-    "was": 1.81,
-    "p": 0.566
+    "mp": 0.529,
+    "was": 1.85,
+    "p": 0.56
    },
    {
     "label": "Dominic Calvert-Lewin gör mål",
     "key": "p:7839",
-    "mp": 0.45,
-    "was": 2.02,
+    "mp": 0.446,
+    "was": 2.04,
     "p": 0.381
+   }
+  ],
+  "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
+ },
+ {
+  "book": "Unibet",
+  "src": "unibet",
+  "match": 560731,
+  "home": "Manchester City",
+  "away": "Tottenham",
+  "comp": "Premier League",
+  "title": "Erling Haaland gör mål och Manchester City vinner",
+  "odds": 2.4,
+  "was": null,
+  "ends": "2027-01-03T16:30:00Z",
+  "pick": "bb:p:38101|home",
+  "p": 0.274,
+  "mp": 0.321,
+  "modelP": 0.204,
+  "legs": [
+   {
+    "label": "Erling Haaland gör mål",
+    "key": "p:38101",
+    "mp": 0.544,
+    "was": 1.67,
+    "p": 0.39
+   },
+   {
+    "label": "Manchester City vinner",
+    "key": "home",
+    "mp": 0.589,
+    "was": 1.66,
+    "p": 0.522
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
