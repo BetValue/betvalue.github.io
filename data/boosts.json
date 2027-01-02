@@ -8,18 +8,18 @@
   "comp": "Premier League",
   "title": "Nicolas Jackson gör matchens första mål",
   "odds": 5.8,
-  "was": 2.6,
+  "was": 2.65,
   "ends": "2027-01-02T17:30:00Z",
   "pick": "p:152515",
-  "p": 0.335,
-  "mp": 0.35,
+  "p": 0.331,
+  "mp": 0.343,
   "modelP": 0.313,
   "legs": [
    {
     "label": "Nicolas Jackson gör matchens första mål",
     "key": "p:152515",
-    "mp": 0.35,
-    "was": 2.6,
+    "mp": 0.343,
+    "was": 2.65,
     "p": 0.313
    }
   ],
@@ -37,40 +37,26 @@
   "was": null,
   "ends": "2027-01-03T16:30:00Z",
   "pick": "bb:p:38101|home",
-  "p": 0.271,
-  "mp": 0.316,
-  "modelP": 0.204,
+  "p": 0.267,
+  "mp": 0.31,
+  "modelP": 0.203,
   "legs": [
    {
     "label": "Erling Haaland gör mål",
     "key": "p:38101",
-    "mp": 0.541,
-    "was": 1.68,
+    "mp": 0.532,
+    "was": 1.71,
     "p": 0.391
    },
    {
     "label": "Manchester City vinner",
     "key": "home",
-    "mp": 0.586,
-    "was": 1.67,
-    "p": 0.523
+    "mp": 0.583,
+    "was": 1.68,
+    "p": 0.52
    }
   ],
   "note": "Spel avgörs genom Opta-data. Spelarna måste starta i matchen för att spel ska kvarstå."
- },
- {
-  "book": "Unibet",
-  "src": "unibet",
-  "match": 560730,
-  "home": "Brighton",
-  "away": "Manchester United",
-  "comp": "Premier League",
-  "title": "Marcus Rashford, Bruno Fernandes och Charalampos Kostoulas – minst 1 skott på mål vardera",
-  "odds": 4,
-  "ends": "2027-01-02T12:30:00Z",
-  "legs": [],
-  "p": null,
-  "note": "Vi kunde inte dela upp boosten i spel som vi kan räkna på."
  },
  {
   "book": "Unibet",
